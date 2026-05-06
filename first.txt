@@ -1,2 +1,13 @@
-first content
-second content
+
+git init
+
+git config --global user.name "name~~"
+git config --global user.email "email@email.com"
+
+git add filename
+git add .
+
+git commit
+git commit -m "message"
+
+git log --all --oneline
