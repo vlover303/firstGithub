@@ -1,1 +1,6 @@
 local edit
+
+
+1. someone push something first
+2. (local) create second.txt -> try push ---> [rejected]
+--- pull first ---
