@@ -2,3 +2,4 @@
 
 design: ui
 dev: login function
+dev: register function
